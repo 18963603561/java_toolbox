@@ -1,0 +1,10 @@
+﻿toolsets:
+  default:
+    tools:
+      - name: echo
+        type: builtin.echo
+        description: Echo input
+  other:
+    tools:
+      - name: version
+        description: Version tool

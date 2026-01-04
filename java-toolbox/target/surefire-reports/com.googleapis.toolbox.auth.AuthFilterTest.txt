@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: com.googleapis.toolbox.auth.AuthFilterTest
 -------------------------------------------------------------------------------
-Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.417 s -- in com.googleapis.toolbox.auth.AuthFilterTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.241 s -- in com.googleapis.toolbox.auth.AuthFilterTest

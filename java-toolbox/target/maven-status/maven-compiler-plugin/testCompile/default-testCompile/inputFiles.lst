@@ -4,5 +4,6 @@ F:\ai-code\genai-toolbox-main\java-toolbox\src\test\java\com\googleapis\toolbox\
 F:\ai-code\genai-toolbox-main\java-toolbox\src\test\java\com\googleapis\toolbox\config\EnvInterpolatorTest.java
 F:\ai-code\genai-toolbox-main\java-toolbox\src\test\java\com\googleapis\toolbox\server\mcp\McpControllerTest.java
 F:\ai-code\genai-toolbox-main\java-toolbox\src\test\java\com\googleapis\toolbox\server\mcp\McpRequestHandlerTest.java
+F:\ai-code\genai-toolbox-main\java-toolbox\src\test\java\com\googleapis\toolbox\server\mcp\SqlQueryToolIntegrationTest.java
 F:\ai-code\genai-toolbox-main\java-toolbox\src\test\java\com\googleapis\toolbox\server\mcp\ToolsConfigIntegrationTest.java
 F:\ai-code\genai-toolbox-main\java-toolbox\src\test\java\com\googleapis\toolbox\server\mcp\ToolsetRoutingIntegrationTest.java
