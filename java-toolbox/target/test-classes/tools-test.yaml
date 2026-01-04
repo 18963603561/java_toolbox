@@ -1,0 +1,5 @@
+tools:
+  - name: echo
+    description: Echo input
+  - name: version
+    description: "token=${TOKEN:default}"

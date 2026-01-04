@@ -1,0 +1,12 @@
+toolbox:
+  toolsFile: "./tools.yaml"
+  auth:
+    enabled: false
+    required: false
+    headerName: "X-API-Key"
+    apiKey: ""
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,info,metrics,prometheus"
